@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iift-delhi-resume-template?ref=github)
 
-![IIFT Delhi Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25960-bf25-72ba-871a-ca512c4cb674/1796801426736.webp)
+![IIFT Delhi Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25960-bf25-72ba-871a-ca512c4cb674/1796801426736.webp)
 
 [Download the sample PDF](iift-delhi-resume-template.pdf)
 
